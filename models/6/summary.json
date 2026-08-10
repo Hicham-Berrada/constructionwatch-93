@@ -1,0 +1,23 @@
+{
+  "run_id": 6,
+  "model_kind": "segformer",
+  "best_epoch": 9,
+  "best_miou_fg": 0.4843269884586334,
+  "final_val_miou_fg": 0.4843269884586334,
+  "final_val_miou": 0.48908400535583496,
+  "final_val_f1_fg": 0.6068344712257385,
+  "final_val_acc": 0.6698736698340675,
+  "suggested_lr": 0.010000000000000064,
+  "class_weights": [
+    0.1165938600897789,
+    0.2761279046535492,
+    18.827993392944336,
+    0.5580205917358398,
+    7.080127239227295,
+    4.808816909790039
+  ],
+  "notes": [
+    "Foreground mIoU is the primary score because background dominates the dataset.",
+    "Use lr_finder.png and training_curves.png for the report."
+  ]
+}
