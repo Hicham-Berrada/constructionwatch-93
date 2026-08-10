@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+# Données brutes et sorties locales
+data/raw/
+dataset.zip
+models/*/last_model.pth
+models/*/epoch_*.json
