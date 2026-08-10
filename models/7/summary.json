@@ -1,0 +1,30 @@
+{
+  "run_id": 7,
+  "model_kind": "segformer",
+  "best_epoch": 50,
+  "best_miou_fg": 0.5545294284820557,
+  "final_val_miou_fg": 0.5545294284820557,
+  "final_val_miou": 0.5642685294151306,
+  "final_val_f1_fg": 0.6597740054130554,
+  "final_val_acc": 0.7407854712892998,
+  "lr_recommendation": {
+    "recommended_max_lr": 0.010000000000000064,
+    "recommended_base_lr": 0.0010000000000000065,
+    "min_loss_lr": 0.010000000000000064,
+    "min_loss": 3.1478221415190397,
+    "best_slope_lr": 1.1236548001387509e-06
+  },
+  "class_weights": [
+    0.1165938600897789,
+    0.2761279046535492,
+    18.827993392944336,
+    0.5580205917358398,
+    7.080127239227295,
+    4.808816909790039
+  ],
+  "notes": [
+    "Foreground mIoU is the primary score because background dominates the dataset.",
+    "Use lr_finder.png and training_curves.png for the report.",
+    "Check diagnostics.json for gradient overflow and rare-class warnings."
+  ]
+}

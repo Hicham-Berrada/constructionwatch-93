@@ -1,0 +1,24 @@
+{
+  "train_val_miou_fg_gap": 0.06868159770965576,
+  "best_epoch": 50,
+  "best_val_miou_fg": 0.5545294284820557,
+  "final_val_miou_fg": 0.5545294284820557,
+  "final_val_acc": 0.7407854712892998,
+  "worst_fg_class": 2,
+  "worst_fg_iou": 0.026865819469094276,
+  "rarest_fg_class": 2,
+  "rarest_fg_support": 800491.0,
+  "total_overflow_steps": 20,
+  "lr_recommendation": {
+    "recommended_max_lr": 0.010000000000000064,
+    "recommended_base_lr": 0.0010000000000000065,
+    "min_loss_lr": 0.010000000000000064,
+    "min_loss": 3.1478221415190397,
+    "best_slope_lr": 1.1236548001387509e-06
+  },
+  "notes": [
+    "If overflow steps are non-zero, reduce LR or increase grad clipping.",
+    "If the worst foreground IoU is very low, consider CE+Dice or focal loss.",
+    "Report foreground metrics separately from overall metrics."
+  ]
+}

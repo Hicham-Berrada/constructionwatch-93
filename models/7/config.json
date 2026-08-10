@@ -1,0 +1,20 @@
+{
+  "run_id": 7,
+  "model_kind": "segformer",
+  "pretrained_model": "nvidia/mit-b0",
+  "img_size": 256,
+  "num_classes": 6,
+  "batch_size": 4,
+  "grad_accum_steps": 4,
+  "epochs": 50,
+  "base_lr": 0.0001,
+  "weight_decay": 0.01,
+  "num_workers": 0,
+  "use_amp": true,
+  "loss_kind": "ce_dice",
+  "dice_weight": 1.0,
+  "scheduler_kind": "onecycle",
+  "seed": 42,
+  "train_ratio": 0.8,
+  "run_lr_finder": true
+}
